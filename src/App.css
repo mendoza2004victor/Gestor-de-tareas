@@ -1,0 +1,98 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+.kanban-board {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+}
+
+.kanban-column {
+  background: #0310c4;
+  padding: 10px;
+  border-radius: 8px;
+  width: 250px;
+}
+
+.kanban-task {
+  background: rgb(98, 96, 96);
+  padding: 8px;
+  border-radius: 5px;
+  margin-bottom: 10px;
+  box-shadow: 0 1px 3px rgba(3, 3, 3, 0.1);
+}
+.add-task-form {
+  display: flex;
+  gap: 5px;
+  margin-top: 10px;
+}
+
+.add-task-form input {
+  flex: 1;
+  padding: 5px;
+  border: 1px solid #680505;
+  border-radius: 4px;
+}
+
+.add-task-form button {
+  padding: 5px 10px;
+  border: none;
+  background-color: #007bff;
+  color: white;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.add-task-form button:hover {
+  background-color: #0056b3;
+}
+.task-link {
+  text-decoration: none;
+  color: inherit;
+}
+body, html, #root {
+  height: 100%;
+  margin: 0;
+  background: rgb(4, 162, 240);
+  color: black;
+  font-family: Arial, sans-serif;
+}
